@@ -40,6 +40,11 @@ var addressPoints = [
     -122.4199061
   ],
   [
+    "Chicago, Illinois",
+    41.851585,
+    -87.619718
+  ],
+  [
     "Barcelona, Spain",
     41.3828939,
     2.1774322
@@ -65,12 +70,12 @@ var addressPoints = [
     8.849240
   ],
   [
-    "Edinburgh, UK",
+    "Edinburgh, UK (remote)",
     55.945218,
     -3.186951
   ],
   [
-    "Offenbach, Germany",
+    "Offenbach, Germany (remote)",
     50.102485,
     8.747282
   ]
