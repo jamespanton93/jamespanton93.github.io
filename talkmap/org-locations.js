@@ -53,5 +53,25 @@ var addressPoints = [
     "Sète, France",
     43.393953,
     3.673208
+  ],
+  [
+    "Hamburg, Germany",
+    53.559711,
+    9.982559
+  ],
+  [
+    "Bremen, Germany",
+    53.103868,
+    8.849240
+  ],
+  [
+    "Edinburgh, UK",
+    55.945218,
+    -3.186951
+  ],
+  [
+    "Offenbach, Germany",
+    50.102485,
+    8.747282
   ]
 ];
